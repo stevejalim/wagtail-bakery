@@ -13,7 +13,7 @@ test_requires = [
     'factory-boy==2.8.1',
     'flake8==3.2.1',
     'isort==4.2.5',
-    'pytest==3.0.5',
+    'pytest==9.0.3',
     'pytest-cov==2.4.0',
     'pytest-django==3.1.2',
 ]
